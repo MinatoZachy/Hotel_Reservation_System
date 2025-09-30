@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "lFuTciYMDRNJSdQxrb7avgij52j0u5Q0rcyqHSpAVQxLO0VEGTXu1dTPtQbqZUHood2ixXnIk6tUHpKFRsqJJw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HansZ\\Downloads\\OneDrive_2_12-12-2023\\Hotel Reservation System\\Hotel Reservation System\\Hotel Reservation System.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HansZ\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\HansZ\\.nuget\\packages\\system.data.oledb\\8.0.0\\system.data.oledb.8.0.0.nupkg.sha512",
+    "C:\\Users\\HansZ\\.nuget\\packages\\system.diagnostics.performancecounter\\8.0.0\\system.diagnostics.performancecounter.8.0.0.nupkg.sha512",
+    "C:\\Users\\HansZ\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
